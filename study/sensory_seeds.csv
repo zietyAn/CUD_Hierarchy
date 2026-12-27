@@ -1,0 +1,7 @@
+Name,X,Y,Z,ROI,MappingMethod,ReferencePointParcel,CentroidDistanceMM,AtlasID,Network,Region
+L_Visual,-14,-78,8,47,"reference-point containing parcel, user-reviewed",47,4.09419698837169,47,Vis,7Networks_LH_Vis_47
+L_Auditory,-54,-14,8,86,"reference-point containing parcel, user-reviewed",86,2.3947220877486,86,SomMot,7Networks_LH_SomMot_5
+L_Somatosensory,-42,-29,65,138,"reference-point containing parcel, user-reviewed",138,3.8190475209065,138,SomMot,7Networks_LH_SomMot_57
+R_Visual,10,-78,8,544,"reference-point containing parcel, user-reviewed",544,4.54229017126823,544,Vis,7Networks_RH_Vis_44
+R_Auditory,58,-14,8,590,"reference-point containing parcel, user-reviewed",590,4.59937712874817,590,SomMot,7Networks_RH_SomMot_9
+R_Somatosensory,38,-29,65,654,"reference-point containing parcel, user-reviewed",654,3.71452979110386,654,SomMot,7Networks_RH_SomMot_73

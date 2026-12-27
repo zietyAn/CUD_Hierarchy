@@ -1,0 +1,12 @@
+/inputs/
+/results/
+**/private/
+*.local.json
+*.mat
+*.nii
+*.nii.gz
+*.zip
+*.asv
+.DS_Store
+Thumbs.db
+__pycache__/
